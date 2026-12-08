@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Matrix 1.1-2-2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-27 17:22+0100\n"
+"POT-Creation-Date: 2026-12-08 21:48+0100\n"
 "PO-Revision-Date: 2025-06-05 16:13+0200\n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -14,1068 +14,797 @@ msgstr ""
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Generator: Poedit 3.6\n"
 
-#: Csparse.c:26 Csparse.c:61 Csparse.c:86 Csparse.c:113 Csparse.c:127
-#: Csparse.c:132 Csparse.c:137 Csparse.c:411
 #, c-format
 msgid "'%s' failed"
 msgstr "'%s' nie powiodło się"
 
-#: Csparse.c:35 cholmod-common.c:54
 #, c-format
 msgid "'%s' slot is not increasing within columns after sorting"
 msgstr "gniazdo '%s' nie jest rosnące wewnątrz kolumny po sortowaniu"
 
-#: Csparse.c:57
 #, c-format
 msgid "'%s' is empty or not square"
 msgstr "'%s' jest pusta lub nie jest kwadratowa"
 
-#: Csparse.c:59 Csparse.c:81 Csparse.c:104 solve.c:43 solve.c:988
 #, c-format
 msgid "dimensions of '%s' and '%s' are inconsistent"
 msgstr "wymiary '%s' oraz '%s' są niespójne"
 
-#: Csparse.c:83
 #, c-format
 msgid "%s(%s, %s) requires m-by-n '%s' with m >= n > 0"
 msgstr "%s(%s, %s) wymaga macierzy m x n '%s' z m >= n > 0"
 
-#: Csparse.c:106
 #, c-format
 msgid "%s(%s, %s) requires m-by-n '%s' with n >= m > 0"
 msgstr "%s(%s, %s) wymaga macierzy m x n '%s' z n >= m > 0"
 
-#: Csparse.c:194 coerce.c:220 coerce.c:240 coerce.c:250 coerce.c:902
-#: coerce.c:908 coerce.c:1012 coerce.c:1498 coerce.c:1518 coerce.c:1528
-#: coerce.c:2058 coerce.c:2253 coerce.c:2259 coerce.c:2265 coerce.c:2394
-#: coerce.c:2401 coerce.c:2491 coerce.c:2626 coerce.c:2704 coerce.c:2726
-#: coerce.c:4324 coerce.c:4393 dense.c:695 matmult.c:939 matmult.c:1291
-#: solve.c:719 solve.c:972 solve.c:1104 sparse.c:1235 sparse.c:1627
 #, c-format
 msgid "invalid '%s' to '%s'"
 msgstr "niepoprawna wartość '%s' przekazana do '%s'"
 
-#: Csparse.c:409
 #, c-format
 msgid "failed to open file \"%s\" for writing"
 msgstr "nie udało się otworzyć pliku '%s' do zapisu"
 
-#: attrib.c:229
 msgid "invalid factor name"
 msgstr "niepoprawna nazwa czynnika"
 
-#: attrib.c:233
 #, c-format
 msgid "attempt to set factor on %s without '%s' slot"
 msgstr "próba ustawienia czynnika na %s bez gniazda '%s'"
 
-#: bind.c:47 bind.c:154
 msgid "number of rows of matrices must match"
 msgstr "liczba wierszy macierzy musi być taka sama"
 
-#: bind.c:49 bind.c:156
 msgid "number of columns of matrices must match"
 msgstr "liczba kolumn macierzy musi być taka sama"
 
-#: bind.c:52 bind.c:159 bind.c:183 bind.c:207 cholmod-common.c:606
-#: cholmod-common.c:757 cholmod-common.c:872 cholmod-common.c:973
-#: cholmod-etc.c:183 cholmod-etc.c:283 cholmod-etc.c:330 coerce.c:215
-#: coerce.c:235 coerce.c:260 coerce.c:268 coerce.c:276 coerce.c:341
-#: coerce.c:1493 coerce.c:1513 coerce.c:1540 coerce.c:1548 coerce.c:1556
-#: matmult.c:28 matmult.c:50 matmult.c:56
 #, c-format
 msgid "dimensions cannot exceed %s"
 msgstr "wymiary nie mogą przekroczyć %s"
 
-#: bind.c:211
 msgid "number of rows of result is not a multiple of vector length"
 msgstr "liczba wierszy wyniku nie jest wielokrotnością długości wektora"
 
-#: bind.c:213
 msgid "number of columns of result is not a multiple of vector length"
 msgstr "liczba kolumn wyniku nie jest wielokrotnością długości wektora"
 
-#: bind.c:628 bind.c:693 sparse.c:914 sparse.c:995
 #, c-format
 msgid "%s cannot exceed %s"
 msgstr "%s nie może być większe niż %s"
 
-#: bind.c:758 bind.c:855 cholmod-common.c:976 cholmod-etc.c:333 coerce.c:29
-#: coerce.c:515 coerce.c:808 coerce.c:942 coerce.c:2769 coerce.c:3038
-#: coerce.c:3143 dense.c:918 matmult.c:151 matmult.c:212 matmult.c:291
-#: matmult.c:379 matmult.c:456 matmult.c:550 matmult.c:868 subscript.c:1232
-#: subscript.c:1417 utils-R.c:32
 #, c-format
 msgid "attempt to allocate vector of length exceeding %s"
 msgstr "próba przydzielenia pamięci dla wektora, którego długość przekracza %s"
 
-#: bind.c:860 matmult.c:1357
 msgid "should never happen ..."
 msgstr "to nie powinno się nigdy zdarzyć..."
 
-#: cholmod-common.c:11 cholmod-common.c:34 validity.c:29 validity.c:149
-#: validity.c:228 validity.c:247 validity.c:256 validity.c:298 validity.c:315
-#: validity.c:349 validity.c:366 validity.c:400 validity.c:402 validity.c:438
-#: validity.c:464 validity.c:484 validity.c:925 validity.c:958 validity.c:1040
-#: validity.c:1060 validity.c:1126 validity.c:1128 validity.c:1176
-#: validity.c:1239 validity.c:1241 validity.c:1287 validity.c:1334
-#: validity.c:1383 validity.c:1416 validity.c:1426 validity.c:1439
-#: validity.c:1493 validity.c:1495 validity.c:1527 validity.c:1539
-#: validity.c:1562 validity.c:1625 validity.c:1644 validity.c:1646
-#: validity.c:1678 validity.c:1713 validity.c:1741
 #, c-format
 msgid "'%s' slot is not of type \"%s\""
 msgstr "gniazdo '%s' nie jest typu \"%s\""
 
-#: cholmod-common.c:14 validity.c:273 validity.c:284 validity.c:300
-#: validity.c:351 validity.c:486 validity.c:927 validity.c:960 validity.c:1062
-#: validity.c:1130 validity.c:1178 validity.c:1243 validity.c:1289
-#: validity.c:1428 validity.c:1445 validity.c:1497 validity.c:1499
-#: validity.c:1529 validity.c:1541 validity.c:1564 validity.c:1680
-#: validity.c:1717 validity.c:1745 validity.c:1795
 #, c-format
 msgid "'%s' slot does not have length %s"
 msgstr "gniazdo '%s' musi mieć długość %s"
 
-#: cholmod-common.c:18 validity.c:303 validity.c:354 validity.c:1633
-#: validity.c:1653 validity.c:1655
 #, c-format
 msgid "first element of '%s' slot is not 0"
 msgstr "pierwszy element gniazda '%s' musi być zerem"
 
-#: cholmod-common.c:23 cholmod-common.c:46 validity.c:34 validity.c:307
-#: validity.c:325 validity.c:358 validity.c:376 validity.c:412 validity.c:414
-#: validity.c:490 validity.c:1007 validity.c:1019 validity.c:1066
-#: validity.c:1139 validity.c:1151 validity.c:1252 validity.c:1264
-#: validity.c:1293 validity.c:1344 validity.c:1393 validity.c:1432
-#: validity.c:1452 validity.c:1533 validity.c:1549 validity.c:1574
-#: validity.c:1638 validity.c:1658 validity.c:1660 validity.c:1687
 #, c-format
 msgid "'%s' slot contains NA"
 msgstr "slot '%s' nie może zawierać braków danych"
 
-#: cholmod-common.c:26 validity.c:309 validity.c:360
 #, c-format
 msgid "'%s' slot is not nondecreasing"
 msgstr "gniazdo '%s' musi zawierać wartości, które są niemalejące"
 
-#: cholmod-common.c:29 validity.c:311 validity.c:362
 #, c-format
 msgid "first differences of '%s' slot exceed %s"
 msgstr "pierwsza różnica gniazda '%s' przekraczają %s"
 
-#: cholmod-common.c:37 validity.c:317 validity.c:368
 #, c-format
 msgid "'%s' slot has length less than %s"
 msgstr "gniazdo '%s' ma długość mniejszą niż %s"
 
-#: cholmod-common.c:49 validity.c:327 validity.c:378 validity.c:416
-#: validity.c:419 validity.c:492 validity.c:1009 validity.c:1068
-#: validity.c:1141 validity.c:1153 validity.c:1254 validity.c:1266
-#: validity.c:1346 validity.c:1395 validity.c:1454 validity.c:1576
-#: validity.c:1689
 #, c-format
 msgid "'%s' slot has elements not in {%s}"
 msgstr "gniazdo '%s' zawiera elementy nienależące do zbioru {%s}"
 
-#: cholmod-common.c:210
 #, c-format
 msgid "'%s' failed in '%s': %s"
 msgstr "'%s' nie powiodło się w '%s': %s"
 
-#: cholmod-common.c:294 cholmod-common.c:1070 cholmod-common.c:1073
-#: cholmod-common.c:1106 cholmod-common.c:1124
 #, c-format
 msgid "'%s' failed in '%s'"
 msgstr "'%s' nie powiodło się w '%s'"
 
-#: cholmod-common.c:599 cholmod-common.c:602 cholmod-common.c:604
-#: cholmod-common.c:750 cholmod-common.c:753 cholmod-common.c:755
-#: cholmod-common.c:865 cholmod-common.c:868 cholmod-common.c:870
-#: cholmod-common.c:967 cholmod-common.c:969 cholmod-etc.c:177
-#: cholmod-etc.c:179 cholmod-etc.c:181 cholmod-etc.c:277 cholmod-etc.c:279
-#: cholmod-etc.c:281 cholmod-etc.c:324 cholmod-etc.c:326 cs-etc.c:43
 #, c-format
 msgid "wrong '%s'"
 msgstr "zły '%s'"
 
-#: cholmod-common.c:609 cholmod-etc.c:186
 #, c-format
 msgid "'%s' would overflow type \"%s\""
 msgstr "'%s' spowoduje przepełnienie typu \"%s\""
 
-#: cholmod-common.c:613 cholmod-etc.c:190
 #, c-format
 msgid "n+1 would overflow type \"%s\""
 msgstr "n+1 przekroczy maksymalną dozwoloną wartość typu \"%s\""
 
-#: cholmod-common.c:618 cholmod-etc.c:195
 #, c-format
 msgid "leading principal minor of order %d is not positive"
 msgstr "wiodący główny minor rzędu %d nie jest dodatnio określony"
 
-#: cholmod-common.c:621 cholmod-etc.c:198
 #, c-format
 msgid "leading principal minor of order %d is zero"
 msgstr "wiodący główny minor rzędu %d wynosi zero"
 
-#: cholmod-common.c:971 cholmod-etc.c:328
 msgid "leading dimension not equal to number of rows"
 msgstr "wymiar wiodący nie jest równy liczbie wierszy"
 
-#: cholmod-common.c:1035
 #, c-format
 msgid "invalid simplicial Cholesky factorization: structural zero on main diagonal in column %d"
 msgstr "nieprawidłowa uproszczona faktoryzacja Cholesky'ego: zero strukturalne na głównej przekątnej w kolumnie %d"
 
-#: cholmod-common.c:1095
 #, c-format
 msgid "CHOLMOD error '%s' at file '%s', line %d"
 msgstr "Błąd 'CHOLMOD' '%s' w pliku '%s', linia %d"
 
-#: cholmod-common.c:1098
 #, c-format
 msgid "CHOLMOD warning '%s' at file '%s', line %d"
 msgstr "Ostrzeżenie 'CHOLMOD' '%s' w pliku '%s', linia %d"
 
-#: coerce.c:24 coerce.c:364 coerce.c:1047
 #, c-format
 msgid "attempt to construct non-square %s"
 msgstr "próba utworzenia niekwadratowej macierzy %s"
 
-#: coerce.c:186 coerce.c:473 coerce.c:1464 coerce.c:1619
 #, c-format
 msgid "second argument of '%s' does not specify a subclass of %s"
 msgstr "drugi argument '%s' nie określa podklasy %s"
 
-#: coerce.c:194 coerce.c:200 coerce.c:481 coerce.c:487 coerce.c:922
-#: coerce.c:1472 coerce.c:1478 coerce.c:1627 coerce.c:1633 coerce.c:2272
-#: coerce.c:3341 coerce.c:3346
 #, c-format
 msgid "'%s' must be \"%s\" or \"%s\""
 msgstr "'%s' musi być '%s' lub '%s'"
 
-#: coerce.c:246 coerce.c:493 coerce.c:790 coerce.c:914 coerce.c:1524
-#: coerce.c:1639 dense.c:321 dense.c:1101 dense.c:1677 dense.c:1682
-#: dense.c:1928 dense.c:2123 sparse.c:785 sparse.c:2450 sparse.c:3142
-#: sparse.c:3147 sparse.c:3152 sparse.c:3428 sparse.c:3665
 #, c-format
 msgid "'%s' must be %s or %s"
 msgstr "'%s' musi być '%s' lub '%s'"
 
-#: coerce.c:266 coerce.c:274 coerce.c:285 coerce.c:1546 coerce.c:1554
-#: coerce.c:1565
 msgid "nonempty vector supplied for empty matrix"
 msgstr "niepusty wektor dostarczony dla pustej macierzy"
 
-#: coerce.c:287 coerce.c:1567
 #, c-format
 msgid "vector length (%lld) exceeds matrix length (%d * %d)"
 msgstr "długość wektora (%lld) przekracza długość macierzy (%d * %d)"
 
-#: coerce.c:290 coerce.c:1570
 #, c-format
 msgid "matrix length (%d * %d) is not a multiple of vector length (%lld)"
 msgstr "długość macierzy (%d * %d) nie jest wielokrotnością długości wektora (%lld)"
 
-#: coerce.c:518
 #, c-format
 msgid "coercing n-by-n %s to %s is not supported for n*n exceeding %s"
 msgstr "przekształcanie macierzy n x n %s do %s nie jest obsługiwane w przypadku gdy n*n przekracza %s"
 
-#: coerce.c:522 coerce.c:812 coerce.c:946
 #, c-format
 msgid "sparse->dense coercion: allocating vector of size %0.1f GiB"
 msgstr "przekształcenie z rozsiane -> gęste: przydzielanie wektora o rozmiarze %0.1f GiB"
 
-#: coerce.c:1193 coerce.c:1938 coerce.c:2945 coerce.c:2951
 #, c-format
 msgid "attempt to construct %s with more than %s nonzero entries"
 msgstr "próba utworzenia %s z więcej niż %s niezerowymi wpisami"
 
-#: coerce.c:3243
 msgid "attempt to pack non-square matrix"
 msgstr "próba spakowania macierzy innej niż kwadratowa"
 
-#: coerce.c:3417 coerce.c:3587
 #, c-format
 msgid "unable to aggregate %s with '%s' and '%s' slots of length exceeding %s"
 msgstr "nie można zagregować %s z gniazdami '%s' oraz '%s' o długości przekraczającej %s"
 
-#: coerce.c:4208
 #, c-format
 msgid "attempt to pack a %s"
 msgstr "próba spakowania %s"
 
-#: coerce.c:4327 dense.c:1231 sparse.c:2581
 #, c-format
 msgid "'%s' must be %s or %s or %s"
 msgstr "'%s' musi być '%s' lub '%s' lub '%s'"
 
-#: dense.c:209 dense.c:214 sparse.c:591 sparse.c:596
 #, c-format
 msgid "'%s' (%d) must be an integer from %s (%d) to %s (%d)"
 msgstr "'%s' (%d) musi być liczbą całkowitą od %s (%d) do %s (%d)"
 
-#: dense.c:217 sparse.c:599
 #, c-format
 msgid "'%s' (%d) must be less than or equal to '%s' (%d)"
 msgstr "'%s' (%d) musi być mniejsze lub równe '%s' (%d)"
 
-#: dense.c:427 sparse.c:1071
 #, c-format
 msgid "replacement diagonal has incompatible type \"%s\""
 msgstr "przekątna zastępująca ma niezgodny typ \"%s\""
 
-#: dense.c:436 sparse.c:1080
 msgid "replacement diagonal has wrong length"
 msgstr "przekątna zastępująca ma niepoprawną długość"
 
-#: dense.c:621 sparse.c:1276
 msgid "attempt to symmetrize a non-square matrix"
 msgstr "próba symetryzacji macierzy niekwadratowej"
 
-#: dense.c:720 sparse.c:1654
 msgid "attempt to get symmetric part of non-square matrix"
 msgstr "próba uzyskania części symetrycznej macierzy niekwadratowej"
 
-#: dense.c:872 sparse.c:2084
 msgid "attempt to get skew-symmetric part of non-square matrix"
 msgstr "próba uzyskania skośno-symetrycznej części macierzy niekwadratowej"
 
-#: dense.c:1672 sparse.c:3137
 #, c-format
 msgid "'%s' must be %d or %d"
 msgstr "'%s' musi być %d lub %d"
 
-#: dense.c:2155
 #, c-format
 msgid "incorrect left cyclic shift, j (%d) < 0"
 msgstr "niepoprawne lewe cykliczne przesunięcie, j (%d) < 0"
 
-#: dense.c:2158
 #, c-format
 msgid "incorrect left cyclic shift, j (%d) >= k (%d)"
 msgstr "niepoprawne lewe cykliczne przesunięcie, j (%d) >= k (%d)"
 
-#: dense.c:2161
 #, c-format
 msgid "incorrect left cyclic shift, k (%d) > ldx (%d)"
 msgstr "niepoprawne lewe cykliczne przesunięcie, k (%d) > ldx (%d)"
 
-#: dense.c:2214
 msgid "unknown error in getGivens"
 msgstr "nieznany błąd w funkcji 'getGivens()'"
 
-#: dense.c:2223 dense.c:2237 dense.c:2267
 msgid "X must be a numeric (double precision) matrix"
 msgstr "'X' musi być macierzą liczbową (o podwójnej precyzji)"
 
-#: dense.c:2239 dense.c:2269
 msgid "y must be a numeric (double precision) matrix"
 msgstr "'y' musi być macierzą liczbową (o podwójnej precyzji)"
 
-#: dense.c:2243 dense.c:2273
 #, c-format
 msgid "number of rows in y (%d) does not match number of rows in X (%d)"
 msgstr "liczba wierszy w 'y' (%d) nie zgadza się z liczbą wierszy w 'X' (%d)"
 
-#: dense.c:2259
 #, c-format
 msgid "LAPACK dposv returned error code %d"
 msgstr "procedura Lapack 'dposv' zwróciła kod błędu %d"
 
-#: dense.c:2287 dense.c:2293
 #, c-format
 msgid "LAPACK dgels returned error code %d"
 msgstr "LAPACK dgels zwrócił kod błędu %d"
 
-#: dense.c:2312
 msgid "X must be a real (numeric) matrix"
 msgstr "'X' musi być rzeczywistą (liczbową) macierzą"
 
-#: dense.c:2315
 #, c-format
 msgid "tol, given as %g, must be >= 0"
 msgstr "argument 'tol', podany jako %g, musi być >= 0"
 
-#: dense.c:2317
 #, c-format
 msgid "tol, given as %g, must be <= 1"
 msgstr "argument 'tol', podany jako %g, musi być mniejszy lub równy 1"
 
-#: dense.c:2346 dense.c:2354
 #, c-format
 msgid "LAPACK dgeqrf returned error code %d"
 msgstr "procedura Lapack 'dgeqrf' zwróciła kod błędu %d"
 
-#: dense.c:2359 dense.c:2382
 #, c-format
 msgid "LAPACK dtrcon returned error code %d"
 msgstr "procedura Lapack 'dtrcon' zwróciła kod błędu %d"
 
-#: determinant.c:33
 msgid "determinant of non-square matrix is undefined"
 msgstr "wyznacznik macierzy niekwadratowej jest niezdefiniowany"
 
-#: determinant.c:276
 #, c-format
 msgid "%s(<%s>) does not support structurally rank deficient case"
 msgstr "%s (<%s>) nie obsługuje przypadku z niedoborem rangi strukturalnej"
 
-#: expm.c:39
 msgid "Matrix exponential requires square, non-null matrix"
 msgstr "Eksponencjowanie macierzy wymaga kwadratowej, niepustej macierzy"
 
-#: expm.c:56 expm.c:58
 #, c-format
 msgid "dgeMatrix_exp: LAPACK routine dgebal returned %d"
 msgstr "dgeMatrix_exp: procedura LAPACK 'dgebal()' zwróciła %d"
 
-#: expm.c:96
 #, c-format
 msgid "dgeMatrix_exp: dgetrf returned error code %d"
 msgstr "dgeMatrix_exp: funkcja 'dgetrf()' zwróciła kod błędu %d"
 
-#: expm.c:98
 #, c-format
 msgid "dgeMatrix_exp: dgetrs returned error code %d"
 msgstr "dgeMatrix_exp: funkcja 'dgetrs()' zwróciła kod błędu %d"
 
-#: factor.c:330
 msgid "dgeMatrix_Schur: argument x must be a non-null square matrix"
 msgstr "dgeMatrix_Schur: argument 'x' musi być niepustą macierzą kwadratową"
 
-#: factor.c:343
 msgid "dgeMatrix_Schur: first call to dgees failed"
 msgstr "dgeMatrix_Schur: pierwsze wywołanie funkcji 'dgees()' nie powiodło się"
 
-#: factor.c:352
 #, c-format
 msgid "dgeMatrix_Schur: dgees returned code %d"
 msgstr "dgeMatrix_Schur: funkcja 'dgees()' zwróciła kod %d"
 
-#: factor.c:403 sparse.c:196
 #, c-format
 msgid "'%s' is not a number"
 msgstr "'%s' nie jest liczbą"
 
-#: factor.c:424
 #, c-format
 msgid "LU factorization of m-by-n %s requires m == n"
 msgstr "Faktoryzacja LU macierzy m x n %s wymaga m == n"
 
-#: factor.c:433
 #, c-format
 msgid "LU factorization of %s failed: out of memory or near-singular"
 msgstr "faktoryzacja LU %s nie powiodła się: brak pamięci lub macierz prawie osobliwa"
 
-#: factor.c:510
 #, c-format
 msgid "QR factorization of m-by-n %s requires m >= n"
 msgstr "Faktoryzacja QR macierzy m x n %s wymaga m >= n"
 
-#: factor.c:519
 #, c-format
 msgid "QR factorization of %s failed: out of memory"
 msgstr "faktoryzacja QR %s nie powiodła się: zabrakło pamięci"
 
-#: factor.c:619 factor.c:897
 #, c-format
 msgid "'%s' is not a number or not finite"
 msgstr "argument '%s' nie jest liczbą lub jest nieskończony"
 
-#: idz.c:467 idz.c:528
 #, c-format
 msgid "incompatible '%s' and '%s' in '%s'"
 msgstr "niezgodne '%s' oraz '%s' w '%s'"
 
-#: kappa.c:10 kappa.c:54
 #, c-format
 msgid "argument '%s' is not of type \"%s\""
 msgstr "argument '%s' nie jest typu \"%s\""
 
-#: kappa.c:13 kappa.c:57
 #, c-format
 msgid "argument '%s' has length %d"
 msgstr "argument '%s' ma długość %d"
 
-#: kappa.c:17 kappa.c:61
 #, c-format
 msgid "argument '%s' (\"%s\") does not have string length %d"
 msgstr "argument '%s' (\"%s\") nie ma ciągu o długości %d"
 
-#: kappa.c:41
 #, c-format
 msgid "argument '%s' (\"%s\") is not \"%s\", \"%s\", \"%s\", \"%s\", \"%s\", or \"%s\""
 msgstr "argument '%s' (\"%s\") nie jest \"%s\", \"%s\", \"%s\", \"%s\", \"%s\", lub \"%s\""
 
-#: kappa.c:75
 #, c-format
 msgid "argument '%s' (\"%s\") is not \"%s\", \"%s\", or \"%s\""
 msgstr "argument '%s' (\"%s\") nie jest \"%s\", \"%s\" ani \"%s\""
 
-#: kappa.c:238
 #, c-format
 msgid "%s(%s) is undefined: '%s' is not square"
 msgstr "%s (%s) jest niezdefiniowane: macierz '%s' nie jest kwadratowa"
 
-#: matmult.c:107 matmult.c:210 matmult.c:289 matmult.c:377 matmult.c:454
-#: matmult.c:548 matmult.c:812 matmult.c:862
 msgid "non-conformable arguments"
 msgstr "niezgodne argumenty"
 
-#: matmult.c:782 matmult.c:810
 #, c-format
 msgid "'%s' does not support complex matrices"
 msgstr "'%s' nie obsługuje macierzy zespolonych"
 
-#: objects.c:23
 #, c-format
 msgid "unexpected type \"%s\" in '%s'"
 msgstr "nieoczekiwany typ \"%s\" w '%s'"
 
-#: objects.c:41 objects.c:58
 #, c-format
 msgid "unexpected kind \"%c\" in '%s'"
 msgstr "nieoczekiwany rodzaj \"%c\" w '%s'"
 
-#: perm.c:26 perm.c:106
 msgid "attempt to get sign of non-permutation"
 msgstr "próba uzyskania znaku nie-permutacji"
 
-#: perm.c:51 perm.c:123
 msgid "attempt to invert non-permutation"
 msgstr "próba odwrócenia nie-permutacji"
 
-#: perm.c:66
 msgid "invalid transposition vector"
 msgstr "niepoprawny wektor transpozycji"
 
-#: perm.c:79 perm.c:81 perm.c:96 perm.c:98 perm.c:113 perm.c:133 perm.c:145
 #, c-format
 msgid "'%s' is not of type \"%s\""
 msgstr "'%s' nie jest typu \"%s\""
 
-#: perm.c:83 perm.c:100 perm.c:147
 #, c-format
 msgid "'%s' does not have length %d"
 msgstr "'%s' nie ma długości %d"
 
-#: perm.c:86 perm.c:103
 #, c-format
 msgid "'%s' is NA"
 msgstr "'%s' posiada wartość NA"
 
-#: perm.c:115 perm.c:138
 #, c-format
 msgid "'%s' or '%s' is not of type \"%s\""
 msgstr "'%s' lub '%s' nie jest typu \"%s\""
 
-#: perm.c:117 perm.c:140
 #, c-format
 msgid "'%s' or '%s' does not have length %d"
 msgstr "'%s' lub '%s' nie ma długości %d"
 
-#: perm.c:120 perm.c:143
 #, c-format
 msgid "'%s' or '%s' is NA"
 msgstr "'%s' lub '%s' ma wartość to NA"
 
-#: perm.c:136
 #, c-format
 msgid "'%s' has length exceeding %s"
 msgstr "'%s' ma długość przekraczającą %s"
 
-#: perm.c:150
 #, c-format
 msgid "'%s' is NA or less than %s"
 msgstr "'%s' to wartość NA lub mniejszą niż %s"
 
-#: solve.c:38
 #, c-format
 msgid "'%s' is not square"
 msgstr "'%s' nie jest macierzą kwadratową"
 
-#: solve.c:497
 #, c-format
 msgid "%s(<%s>, <%s>) failed: out of memory"
 msgstr "%s (<%s>, <%s>) nie powiodło się: brak pamięci"
 
-#: solve.c:618
 #, c-format
 msgid "attempt to construct %s with more than %s nonzero elements"
 msgstr "próba utworzenia %s z więcej niż %s elementów niezerowych"
 
-#: subscript.c:1542 subscript.c:1695 subscript.c:1938 subscript.c:2122
 #, c-format
 msgid "%s too dense for %s; would have more than %s nonzero entries"
 msgstr "%s jest zbyt gęste dla %s; miałby więcej niż %s niezerowych wpisów"
 
-#: subscript.c:2209
 #, c-format
 msgid "NA subscripts in %s not supported for '%s' inheriting from %s"
 msgstr "Indeksy NA w %s nie są obsługiwane dla '%s' dziedziczącego z %s"
 
-#: t_subassign.c:141
 msgid "invalid class of 'x' in Csparse_subassign()"
 msgstr "niepoprawna klasa 'x' w funkcji 'Csparse_subassign()'"
 
-#: t_subassign.c:143
 msgid "invalid class of 'value' in Csparse_subassign()"
 msgstr "niepoprawna klasa 'value' w funkcji 'Csparse_subassign()'"
 
-#: t_subassign.c:186
 #, c-format
 msgid "x[] <- val: val is coerced to logical for \"%s\" x"
 msgstr "x[] <- val: 'val' została przekształcone w wartość logiczną dla \"%s\" 'x'"
 
-#: t_subassign.c:191
 #, c-format
 msgid "x[] <- val: val should be integer or logical, is coerced to integer, for \"%s\" x"
 msgstr "x[] <- val: 'val' powinno być liczbą całkowitą lub wartością logiczną, została przekształcona na liczbę całkowitą, dla \"%s\" 'x'"
 
-#: t_subassign.c:198
 msgid "programming error in Csparse_subassign() should never happen"
 msgstr "błąd programowy w funkcji 'Csparse_subassign()' nie powinien się wydarzyć"
 
-#: utils-R.c:30 utils-R.c:116
 #, c-format
 msgid "indices would exceed %s"
 msgstr "indeksy przekroczyłyby %s"
 
-#: utils-R.c:235 utils-R.c:272 utils-R.c:283 utils-R.c:316
 msgid "Argument must be numeric-like atomic vector"
 msgstr "Argument musi być atomowym wektorem liczbowym"
 
-#: utils-R.c:349
 msgid "'data' must be of a vector type"
 msgstr "'data' musi być typu wektorowego"
 
-#: utils-R.c:356
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "niepoprawny argument '%s'"
 
-#: utils-R.c:363 utils-R.c:371
 msgid "non-numeric matrix extent"
 msgstr "nieliczbowy rozmiar macierzy"
 
-#: utils-R.c:366
 msgid "invalid 'nrow' value (too large or NA)"
 msgstr "niepoprawna wartość 'nrow' (zbyt duża lub wartość NA)"
 
-#: utils-R.c:368
 msgid "invalid 'nrow' value (< 0)"
 msgstr "niepoprawna wartość 'nrow' (< 0)"
 
-#: utils-R.c:374
 msgid "invalid 'ncol' value (too large or NA)"
 msgstr "niepoprawna wartość 'ncol' (zbyt duża lub wartość NA)"
 
-#: utils-R.c:376
 msgid "invalid 'ncol' value (< 0)"
 msgstr "niepoprawna wartość 'ncol' (< 0)"
 
-#: utils-R.c:394
 #, c-format
 msgid "data length [%lld] is not a sub-multiple or multiple of the number of rows [%d]"
 msgstr "długość danych [%lld] nie jest podwielokrotnością ani wielokrotnością liczby wierszy [%d]"
 
-#: utils-R.c:399
 #, c-format
 msgid "data length [%lld] is not a sub-multiple or multiple of the number of columns [%d]"
 msgstr "długość danych [%lld] nie jest podwielokrotnością ani wielokrotnością liczby kolumn [%d]"
 
-#: utils-R.c:403
 msgid "data length exceeds size of matrix"
 msgstr "długość danych przekracza rozmiar macierzy"
 
-#: utils-R.c:408
 msgid "too many elements specified"
 msgstr "określono zbyt dużo elementów"
 
-#: utils-R.c:548
 msgid "Argument ij must be 2-column integer matrix"
 msgstr "Argument 'ij' musi być 2-kolumnową macierzą liczb całkowitych"
 
-#: utils-R.c:573
 msgid "subscript 'i' out of bounds in M[ij]"
 msgstr "indeks 'i' poza zakresem w 'M[ij]'"
 
-#: utils-R.c:575
 msgid "subscript 'j' out of bounds in M[ij]"
 msgstr "indeks 'j' poza zakresem w 'M[ij]'"
 
-#: utils-R.c:629
 msgid "i and j must be integer vectors of the same length"
 msgstr "'i' oraz 'j' muszą być wektorami liczb całkowitych o tej samej długości"
 
-#: validity.c:31 validity.c:52 validity.c:230 validity.c:249 validity.c:258
-#: validity.c:440 validity.c:466 validity.c:976 validity.c:1418 validity.c:1442
 #, c-format
 msgid "'%s' slot does not have length %d"
 msgstr "gniazdo '%s' nie ma długości %d"
 
-#: validity.c:36 validity.c:931 validity.c:964
 #, c-format
 msgid "'%s' slot has negative elements"
 msgstr "gniazdo '%s' ma elementy ujemne"
 
-#: validity.c:50 validity.c:163
 #, c-format
 msgid "'%s' slot is not a list"
 msgstr "gniazdo '%s' nie jest listą"
 
-#: validity.c:68
 #, c-format
 msgid "%s[[%d]] is not NULL or a vector"
 msgstr "%s [[%d]] nie jest wartością NULL ani wektorem"
 
-#: validity.c:71
 #, c-format
 msgid "length of %s[[%d]] (%lld) is not equal to %s[%d] (%d)"
 msgstr "długość %s[[%d]] (%lld) nie jest równa %s[%d] (%d)"
 
-#: validity.c:169
 #, c-format
 msgid "'%s' slot has no '%s' attribute"
 msgstr "gniazdo '%s' nie ma atrybutu '%s'"
 
-#: validity.c:180 validity.c:243 validity.c:434 validity.c:505 validity.c:1081
-#: validity.c:1412 validity.c:1773
 #, c-format
 msgid "%s[1] != %s[2] (matrix is not square)"
 msgstr "%s [1] != %s[2] (macierz nie jest kwadratowa)"
 
-#: validity.c:205 validity.c:218
 #, c-format
 msgid "%s[1] differs from %s[2]"
 msgstr "%s [1] różni się od %s[2]"
 
-#: validity.c:233 validity.c:252 validity.c:261 validity.c:443
 #, c-format
 msgid "'%s' slot is not \"%s\" or \"%s\""
 msgstr "gniazdo '%s' nie jest \"%s\" ani \"%s\""
 
-#: validity.c:330 validity.c:1579
 #, c-format
 msgid "'%s' slot is not increasing within columns"
 msgstr "gniazdo '%s' nie jest rosnące wewnątrz kolumn"
 
-#: validity.c:381
 #, c-format
 msgid "'%s' slot is not increasing within rows"
 msgstr "gniazdo '%s' nie jest rosnące wewnątrz wierszy"
 
-#: validity.c:405 validity.c:789 validity.c:815 validity.c:841 validity.c:1042
-#: validity.c:1648 validity.c:1650
 #, c-format
 msgid "'%s' and '%s' slots do not have equal length"
 msgstr "gniazda '%s' oraz '%s' nie mają jednakowej długości"
 
-#: validity.c:408
 #, c-format
 msgid "'%s' slot has nonzero length but %s is 0"
 msgstr "gniazdo '%s' ma niezerową długość, ale %s ma wartość 0"
 
-#: validity.c:449 validity.c:453
 #, c-format
 msgid "'%s' slot is \"%s\" but '%s' slot does not have length %s"
 msgstr "gniazdo '%s' to \"%s\", ale gniazdo '%s' nie ma długości %s"
 
-#: validity.c:469
 #, c-format
 msgid "'%s' slot is not %d or %d"
 msgstr "gniazdo '%s' nie jest %d ani %d"
 
-#: validity.c:475 validity.c:478
 #, c-format
 msgid "%s-by-%s %s invalid for positive '%s' when %s=%d"
 msgstr "%s x %s %s jest nieprawidłowa dla dodatniego '%s'', gdy %s=%d"
 
-#: validity.c:515 validity.c:1144 validity.c:1156 validity.c:1257
-#: validity.c:1269 validity.c:1349 validity.c:1398 validity.c:1457
 #, c-format
 msgid "'%s' slot contains duplicates"
 msgstr "gniazdo '%s' zawiera duplikaty"
 
-#: validity.c:543 validity.c:588 validity.c:634 validity.c:679 validity.c:723
-#: validity.c:758
 #, c-format
 msgid "%s=\"%s\" but there are entries below the diagonal"
 msgstr "%s=\"%s\" ale poniżej przekątnej znajdują się wpisy"
 
-#: validity.c:553 validity.c:601 validity.c:644 validity.c:692 validity.c:728
-#: validity.c:769
 #, c-format
 msgid "%s=\"%s\" but there are entries above the diagonal"
 msgstr "%s=\"%s\" ale powyżej przekątnej znajdują się wpisy"
 
-#: validity.c:591 validity.c:604 validity.c:682 validity.c:695 validity.c:761
-#: validity.c:772
 #, c-format
 msgid "%s=\"%s\" but there are entries on the diagonal"
 msgstr "%s=\"%s\" ale na przekątnej znajdują się wpisy"
 
-#: validity.c:877 validity.c:901 validity.c:905
 msgid "matrix has negative diagonal elements"
 msgstr "macierz ma ujemne elementy diagonalne"
 
-#: validity.c:921 validity.c:949 validity.c:953
 msgid "matrix has nonunit diagonal elements"
 msgstr "macierz ma niejednostkowe elementy diagonalne"
 
-#: validity.c:973 validity.c:998 validity.c:1792
 #, c-format
 msgid "'%s' slot is not of type \"%s\" or \"%s\""
 msgstr "gniazdo '%s' nie jest typu \"%s\" ani \"%s\""
 
-#: validity.c:981 validity.c:988
 #, c-format
 msgid "'%s' slot is NA"
 msgstr "gniazdo '%s' ma wartość NA"
 
-#: validity.c:983 validity.c:990
 #, c-format
 msgid "'%s' slot is negative"
 msgstr "gniazdo '%s' ma wartość ujemną"
 
-#: validity.c:992
 #, c-format
 msgid "'%s' slot exceeds %s"
 msgstr "gniazdo '%s' przekracza '%s'"
 
-#: validity.c:1002
 #, c-format
 msgid "'%s' slot has length greater than '%s' slot"
 msgstr "gniazdo '%s' ma długość większą niż gniazdo '%s'"
 
-#: validity.c:1012 validity.c:1640 validity.c:1662 validity.c:1664
 #, c-format
 msgid "'%s' slot is not increasing"
 msgstr "gniazdo '%s' nie jest rosnące"
 
-#: validity.c:1022
 #, c-format
 msgid "'%s' slot has elements not in {%s} after truncation towards zero"
 msgstr "gniazdo '%s' ma elementy, których nie ma w {%s} po obcięciu w kierunku zera"
 
-#: validity.c:1025
 #, c-format
 msgid "'%s' slot is not increasing after truncation towards zero"
 msgstr "gniazdo '%s' nie jest rosnące po obcięciu w kierunku zera"
 
-#: validity.c:1091 validity.c:1118 validity.c:1780 validity.c:1787
 #, c-format
 msgid "dimensions of '%s' slot are not identical to '%s'"
 msgstr "wymiary gniazda '%s' nie są identyczne z wymiarami gniazda '%s'"
 
-#: validity.c:1093
 #, c-format
 msgid "'%s' slot is upper (not lower) triangular"
 msgstr "gniazdo '%s' jest górną (nie dolną) macierzą trójkątną"
 
-#: validity.c:1106
 #, c-format
 msgid "'%s' slot has nonunit diagonal elements"
 msgstr "gniazdo '%s' ma niejednostkowe elementy diagonalne"
 
-#: validity.c:1120
 #, c-format
 msgid "'%s' slot is lower (not upper) triangular"
 msgstr "gniazdo '%s' jest dolną (nie górną) macierzą trójkątną"
 
-#: validity.c:1132 validity.c:1245 validity.c:1336 validity.c:1385
 #, c-format
 msgid "'%s' slot does not have length %s or length %s"
 msgstr "gniazdo '%s' nie ma długości %s ani długości %s"
 
-#: validity.c:1172
 msgid "matrix has more columns than rows"
 msgstr "macierz ma więcej kolumn niż wierszy"
 
-#: validity.c:1192
 #, c-format
 msgid "'%s' slot has fewer than %s rows"
 msgstr "gniazdo '%s' ma mniej niż %s wierszy"
 
-#: validity.c:1194
 #, c-format
 msgid "'%s' slot has more than %s rows"
 msgstr "gniazdo '%s' ma więcej niż %s wierszy"
 
-#: validity.c:1196 validity.c:1218
 #, c-format
 msgid "'%s' slot does not have %s columns"
 msgstr "gniazdo '%s' nie ma kolumn %s"
 
-#: validity.c:1203
 #, c-format
 msgid "'%s' slot must be lower trapezoidal but has entries above the diagonal"
 msgstr "gniazdo '%s' musi być dolnym trapezem, ale ma wpisy powyżej przekątnej"
 
-#: validity.c:1216
 #, c-format
 msgid "'%s' slot does not have %s row"
 msgstr "gniazdo '%s' nie ma wiersza %s"
 
-#: validity.c:1225
 #, c-format
 msgid "'%s' slot must be upper trapezoidal but has entries below the diagonal"
 msgstr "gniazdo '%s' musi być górnym trapezem, ale ma wpisy poniżej przekątnej"
 
-#: validity.c:1229
 #, c-format
 msgid "'%s' slot has negative diagonal elements"
 msgstr "gniazdo '%s' ma ujemne elementy diagonalne"
 
-#: validity.c:1295
 #, c-format
 msgid "'%s' slot has elements not in {%s}\\{%s}"
 msgstr "gniazdo '%s' zawiera elementy nienależące do {%s}\\{%s}"
 
-#: validity.c:1304
 #, c-format
 msgid "'%s' slot has unpaired negative elements"
 msgstr "gniazdo '%s' ma niesparowane elementy ujemne"
 
-#: validity.c:1330 validity.c:1374 validity.c:1378 validity.c:1726
-#: validity.c:1758
 msgid "Cholesky factor has negative diagonal elements"
 msgstr "Czynnik Cholesky'ego ma ujemne elementy diagonalne"
 
-#: validity.c:1421
 #, c-format
 msgid "%s[%d] (%s) is not in %s"
 msgstr "%s[%d] (%s) nie jest w %s"
 
-#: validity.c:1434 validity.c:1535
 #, c-format
 msgid "%s is not in {%s}"
 msgstr "%s nie jest w {%s}"
 
-#: validity.c:1471
 #, c-format
 msgid "%s is not representable as \"%s\""
 msgstr "%s nie jest reprezentowalne jako \"%s\""
 
-#: validity.c:1476 validity.c:1482
 #, c-format
 msgid "%s[%d] (%s) is not %d or %d"
 msgstr "%s[%d] (%s) nie jest %d ani %d"
 
-#: validity.c:1479 validity.c:1595 validity.c:1598 validity.c:1601
 #, c-format
 msgid "%s[%d] (%s) is not %d"
 msgstr "%s [%d] (%s) nie jest %d"
 
-#: validity.c:1504
 #, c-format
 msgid "%s has elements not in {%s}"
 msgstr "%s ma elementy, nie w {%s}"
 
-#: validity.c:1507
 #, c-format
 msgid "%s has elements not in {%s}\\{%s}"
 msgstr "%s ma elementy, nie w {%s}\\{%s}"
 
-#: validity.c:1510
 #, c-format
 msgid "%s is %d but columns are not stored in increasing order"
 msgstr "%s wynosi %d, ale kolumny nie są przechowywane w kolejności rosnącej"
 
-#: validity.c:1513 validity.c:1516
 #, c-format
 msgid "traversal of '%s' slot does not complete in exactly %s steps"
 msgstr "przechodzenie przez gniazdo '%s' nie kończy się dokładnie w %s krokach"
 
-#: validity.c:1522 validity.c:1524
 #, c-format
 msgid "%s is not %d"
 msgstr "%s nie jest %d"
 
-#: validity.c:1545
 #, c-format
 msgid "column '%s' is stored first but %s is not 0"
 msgstr "kolumna '%s' jest zapisana jako pierwsza, ale %s nie ma wartości 0"
 
-#: validity.c:1551
 #, c-format
 msgid "'%s' slot is not increasing when traversed in stored column order"
 msgstr "gniazdo '%s' nie jest rosnące podczas przechodzenia w zapisanej kolejności kolumn"
 
-#: validity.c:1553
 #, c-format
 msgid "'%s' slot allocates fewer than %s elements for column '%s'"
 msgstr "gniazdo '%s' przydziela mniej niż %s elementów dla kolumny '%s'"
 
-#: validity.c:1556
 #, c-format
 msgid "'%s' slot allocates more than %s elements for column '%s'"
 msgstr "gniazdo '%s' przydziela więcej niż %s elementów dla kolumny '%s'"
 
-#: validity.c:1570
 #, c-format
 msgid "first entry in column '%s' does not have row index '%s'"
 msgstr "pierwszy wpis w kolumnie '%s' nie ma indeksu wiersza '%s'"
 
-#: validity.c:1604 validity.c:1607
 #, c-format
 msgid "%s[%d] (%s) is negative"
 msgstr "%s [%d] (%s) jest ujemne"
 
-#: validity.c:1610
 #, c-format
 msgid "%s[%d] (%s) is not less than %s"
 msgstr "%s [%d] (%s) jest nie mniejsze niż %s"
 
-#: validity.c:1628
 #, c-format
 msgid "'%s' slot has length less than %d"
 msgstr "gniazdo '%s' ma długość mniejszą niż %d"
 
-#: validity.c:1630
 #, c-format
 msgid "'%s' slot has length greater than %s"
 msgstr "gniazdo '%s' ma długość większą niż %s"
 
-#: validity.c:1635
 #, c-format
 msgid "last element of '%s' slot is not %s"
 msgstr "ostatni element gniazda '%s' nie jest %s"
 
-#: validity.c:1668
 #, c-format
 msgid "first differences of '%s' slot are less than those of '%s' slot"
 msgstr "pierwsze różnice między gniazdem '%s' są mniejsze niż te w gnieździe '%s'"
 
-#: validity.c:1671
 #, c-format
 msgid "supernode lengths exceed %s"
 msgstr "długości superwęzłów przekraczają %s"
 
-#: validity.c:1673
 #, c-format
 msgid "first differences of '%s' slot are not equal to supernode lengths"
 msgstr "pierwsze różnice w gnieździe '%s' nie są równe długościom superwęzłów"
 
-#: validity.c:1693
 #, c-format
 msgid "'%s' slot is wrong within diagonal blocks (row and column indices do not coincide)"
 msgstr "gniazdo '%s' jest nieprawidłowe w blokach diagonalnych (indeksy wierszy i kolumn nie pokrywają się)"
 
-#: validity.c:1696
 #, c-format
 msgid "'%s' slot is not increasing within supernodes"
 msgstr "gniazdo '%s' nie jest rosnące wewnątrz superwęzłów"
 
-#: validity.c:1811
 #, c-format
 msgid "invalid class \"%s\" object: %s"
 msgstr "niepoprawna klasa \"%s\" obiektu: %s"
 
-#: vector.c:90
 #, c-format
 msgid "%s length cannot exceed %s"
 msgstr "długość %s nie może przekroczyć %s"

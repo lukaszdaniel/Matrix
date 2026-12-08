@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Matrix 1.7-4\n"
-"POT-Creation-Date: 2025-12-27 17:22\n"
+"Project-Id-Version: Matrix 1.7-7\n"
+"POT-Creation-Date: 2026-12-08 21:47\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -233,6 +233,13 @@ msgstr ""
 #. R/solve.R: gettextf("'%s' is not square", "a")
 
 msgid "'%s' is not square"
+msgstr ""
+
+
+#: R/Auxiliaries.R: 0
+#. R/Auxiliaries.R: gettextf("'%s' is not yet implemented in method for '%s'", generic,     group)
+
+msgid "'%s' is not yet implemented in method for '%s'"
 msgstr ""
 
 
@@ -552,6 +559,13 @@ msgid "<seqMat>  -->  <abIndex> is not yet implemented"
 msgstr ""
 
 
+#: R/zzz.R: 0
+#. R/zzz.R: gettext("A safer, allocating replacement for that usage may be provided upon request.")
+
+msgid "A safer, allocating replacement for that usage may be provided upon request."
+msgstr ""
+
+
 #: R/construct.R: 0
 #. R/construct.R: gettextf("Class %s is not yet implemented", dQuote(cNam))
 
@@ -656,6 +670,13 @@ msgstr ""
 #. R/HBMM.R: stop("Not a valid format")
 
 msgid "Not a valid format"
+msgstr ""
+
+
+#: R/zzz.R: 0
+#. R/zzz.R: gettext("Notify maintainer(\"Matrix\") of your need for sort.if.needed=TRUE.")
+
+msgid "Notify maintainer(\"Matrix\") of your need for sort.if.needed=TRUE."
 msgstr ""
 
 
@@ -776,6 +797,13 @@ msgstr ""
 #. R/Auxiliaries.R: gettextf("cannot coerce matrix of type \"%s\" to %s", typeof(y),     "diagonalMatrix")
 
 msgid "cannot coerce matrix of type \"%s\" to %s"
+msgstr ""
+
+
+#: R/coerce.R: 0
+#. R/coerce.R: gettextf("coercion from \"%s\" to \"%s\" is not defined", "NULL",     "sparseVector")
+
+msgid "coercion from \"%s\" to \"%s\" is not defined"
 msgstr ""
 
 
