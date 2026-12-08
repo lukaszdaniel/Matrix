@@ -16,6 +16,10 @@ setMethod("Summary", c(x = "denseMatrix"),
               if(.Generic == "prod")
                   return(prod(.Call(R_dense_prod, x, na.rm),
                               ..., na.rm = na.rm))
+              ## logsumexp depends on multiplicities of symmetric entries.
+              if(.Generic == "logsumexp")
+                  return(get(.Generic, mode = "function")(
+                      as(x, "matrix"), ..., na.rm = na.rm))
               cl <- .M.nonvirtual(x)
               kind <- substr(cl, 1L, 1L)
               shape <- substr(cl, 2L, 2L)
