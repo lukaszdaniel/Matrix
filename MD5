@@ -1,9 +1,9 @@
 ff38f95916965b86bb63a18dc828f884 *src/cs-etc.c
 1278d3c21ed8726e9048f7031fc4cbd5 *src/objects.h
-ebac30257407d17ae0e503c55dc014fb *src/expm.c
+b8ae113ca87521e991d7563f3bd07fb2 *src/expm.c
 1e950bcfe739de1fa814cda80a680aa8 *src/sparse.h
 ae9faa18a9b4d9e424979c2c8018c110 *src/bind.h
-1206e4bab5cfa1b096f6289b459252c5 *src/version.h
+bb0228f45d1f946f6da174c652300b41 *src/version.h
 9542b498b327ff7c9345ed5df2b9fc01 *src/t_rle.c
 f0bb8db176ebc8b6356f82c6197daff4 *src/factor.h
 42a5a13f71df7c64201fc5dfe518e0b4 *src/Lapack-etc.h
@@ -12,8 +12,8 @@ b4abfc8a01b077f258e5b7fe73382dbb *src/Makevars
 15d79a179e59c135b44f5967efd8d90f *src/kappa.c
 6bf795e3fcf1fd05aea0ec1fa801ff3d *src/matmult.c
 28438ed30c5bcfeb627f207b4bb81b7a *src/Msymbols.h
-e67fc2211bedfe8cce72c8629c8b1c4f *src/cholmod-common.c
-cfacf242df315c0b82f77205af616830 *src/coerce.c
+e86c4638c8a95ef4ee4b56a84e83eff1 *src/cholmod-common.c
+612b4e20b8c13beaa3ec8e61f52a83be *src/coerce.c
 5057233acdd848262cf1259e81fd5206 *src/cholmod-etc.h
 3a00ec0197947e526799ddef28b9f265 *src/idz.c
 fb5d6b8b559b3c6f369d335d7286afec *src/determinant.c
@@ -734,7 +734,7 @@ bdd0b79f0238cab0b2600dade44e85b9 *src/SuiteSparse/CCOLAMD/Source/ccolamd_l.c
 c7e4d0db483efe92dc836aac9ec0e894 *src/solve.h
 3b657b53e32d2704cf020faa8cff4958 *src/cholmod-etc.c
 c1c0f607981a86ffd6d48d4cbe958ccc *src/validity.c
-d904fc2ced851d8934723e2cdea3e539 *src/init.c
+357ac37036336e97072e832a5e867eba *src/init.c
 f9ee4aa8d7003068ebace0d47144cde4 *src/matmult.h
 7b5b77d43631333b6384df9a60d7e72d *src/utils.c
 0b015211a474aa369610621fd3c543c2 *src/idz.h
@@ -746,7 +746,7 @@ f9ee4aa8d7003068ebace0d47144cde4 *src/matmult.h
 f0fc2f470ea62fe17c4ba59d5f329151 *src/subassign.c
 22ba2bee6a8de4cda0c60534be652beb *src/determinant.h
 c868b7a3a85521769278f47fc2860c28 *src/perm.c
-3ef06bbf30f553eb1fadcca85b9956dc *src/Csparse.c
+f529b51220cdd5404b5cdfb44e950887 *src/Csparse.c
 7ddfb9a09ea189bf314431ee2abe7a76 *src/cholmod-common.h
 784571681aa041d7248177f73ac61a09 *src/expm.h
 713fcb33f963fb6c20ccc1fd768aefb0 *src/dense.c
@@ -766,8 +766,8 @@ fe86ffab508369b6f3e0ca2e08f6746c *src/factor.c
 b4db39fe5270493d415e0f51ef67ccf0 *src/utils.h
 9cf13c0fb22d926e8ead0beac44bc52e *.Rinstignore
 c7ce869602cbdbcd1ab36489ac6c383c *cleanup
-13065aeaaa13c85464ff9903666dbd06 *build/partial.rdb
-70f47869bac64cf32f3edb2a45cab659 *build/vignette.rds
+061bf2b7f28e0b9a3dd876e6f584685e *build/partial.rdb
+2adfedf9149b13fdfc192d9f682b697f *build/vignette.rds
 c0b134f5e751f760f4f60495888439f2 *man/dgRMatrix-class.Rd
 2e7fd0a03a8b6a038cd856ee0b861e7a *man/unpackedMatrix-class.Rd
 bec00d32ab2f01ac1a0c10b85bf3508b *man/Diagonal.Rd
@@ -897,7 +897,7 @@ d4d34696eceef2a9fb972a1db930f0a2 *man/cbind2-methods.Rd
 1cf0376b9ef9184439c06de7864adaef *man/dMatrix-class.Rd
 666aa7dd876caa4e70e8b6a538754821 *NAMESPACE
 6fcc6ba401b1b8c8fb37d982a4a1b61b *LICENCE
-387f02d6a1794e616fc26a99b53c6cf3 *DESCRIPTION
+d9c78de34c4dfdc40923e454eb99d52e *DESCRIPTION
 566f88aefa92b4b86438f78d7556b49e *R/abstract.R
 e3b9f6f970613076e4a0161390f4f468 *R/HBMM.R
 e30af337433eb4baff5b1ab6769f0f0c *R/lu.R
@@ -913,7 +913,7 @@ fbed493ac3fea8c73a9b4b98a023208b *R/vector.R
 4975f5a0fd9a9fdcf3b13bf63ee99d7e *R/BunchKaufman.R
 e1de087188a64ce3ff7851cae9fe62e1 *R/index.R
 ab5cc27deac115816214f76aa0ec9bdd *R/coerce-graph.R
-add1a525aea802ee8bd755faba95a5b1 *R/Ops.R
+a8d18686071d69dda21f7052daaf5c54 *R/Ops.R
 4e12f8d103c20104247837f95ba0aba1 *R/coerce.R
 158751c1134188d68f9e1dce9cac8652 *R/construct.R
 41bdc701502b0096f23a48bde2df7b89 *R/00_Generic.R
@@ -947,12 +947,12 @@ ad09a63a07c77ea099a97cfb93fae17b *R/dense.R
 7acb17192c1c08969822defdd531e35a *R/KhatriRao.R
 ccfbef9a372ed04def7b029b38f8004e *R/Auxiliaries.R
 2c8428619f17bcbd37fb747c73ce4e1a *R/not.R
-b23ea37a55cd814a1a47af0e6fb3455a *inst/NEWS.Rd
+153761abd2aacd92ca0690eeb9d99405 *inst/NEWS.Rd
 c54af18acaf2a18fad0cfe5f4fe54e83 *inst/test-tools.R
 521f406135ff54057933d9a152482ec7 *inst/include/cholmod.h
 7d96680b80f7792dda638a3900abab51 *inst/include/Matrix_stubs.c
 6fdcd5a91d9555530f9f51c7a6ea0910 *inst/include/Matrix/cholmod.h
-4efb361c6d7fbff3ce944c7e15cb22e8 *inst/include/Matrix/version.h
+c9b7ca8866656adffd9fb23646beae90 *inst/include/Matrix/version.h
 a8f80507036f68ab0180c36e4d874abd *inst/include/Matrix/alloca.h
 851b528969721a8bfa532fd9ec412642 *inst/include/Matrix/remap.h
 c0f2e987fab19d1aa27b3694d1fd9ffa *inst/include/Matrix/stubs.c
@@ -960,13 +960,13 @@ c0f2e987fab19d1aa27b3694d1fd9ffa *inst/include/Matrix/stubs.c
 393d17634a64d5414c62d83cb4b05764 *inst/include/Matrix/Matrix.h
 9a7e9eac66c8e2e4f302ef50e52e7a56 *inst/include/Matrix.h
 8844c3f19f4b5119f7bfdec7f725c26e *inst/test-tools-1.R
-0e2249f9cd824fef463184c71d28951b *inst/doc/sparseModels.pdf
+d345e4f83cb2393c3f4296499ba2d3d9 *inst/doc/sparseModels.pdf
 6df6adf86f3252a083749d8dda3f2fb0 *inst/doc/Introduction.R
-eed62947f4517f9de8764ae4a624676f *inst/doc/Comparisons.pdf
+130eca675b5be91c4ee8b31e7bf31b1c *inst/doc/Comparisons.pdf
 5849d8551656e633856dbbb19a460b6e *inst/doc/Intro2Matrix.Rnw
-6d5dbcbf3ab9f5fbc7268abc000a457c *inst/doc/Design-issues.pdf
+6a467603f619c2e7cd678d651f358f7b *inst/doc/Design-issues.pdf
 6765a14dcf1e733eb86e03479136693f *inst/doc/Design-issues.R
-34d3d630c505734cb851f8de06278f98 *inst/doc/Intro2Matrix.pdf
+a622ddab80d7de55e7fed64faeab7961 *inst/doc/Intro2Matrix.pdf
 960a705a83a4a2fe2afeea2985496216 *inst/doc/Intro2Matrix.R
 ac8fd74a778d6405d1c36bff8166a6c7 *inst/doc/sparseModels.R
 c39a26dfe7ccaafd044e88468155b153 *inst/doc/Introduction.Rnw
@@ -997,7 +997,7 @@ b46727c71b60d35ad5d2f927c4a3929b *inst/doc/SuiteSparse/CHOLMOD/SuiteSparse_metis
 cc929a77c3e1928dbba78e780bf57271 *inst/doc/SuiteSparse/CCOLAMD/README.txt
 2bd2896847fb11eaf102158b8696c884 *inst/doc/Design-issues.Rnw
 ec6706d0a1528e5d52362d0897ad5e51 *inst/doc/Comparisons.R
-c3d335adf4b736e8e05184c7cebdc046 *inst/doc/Introduction.pdf
+7892526f6c6ea1f1ce26b3b3f3b4a21a *inst/doc/Introduction.pdf
 813e0c8cc7a5f7ecff43e5882270a431 *inst/doc/sparseModels.Rnw
 f6c9e4986022f1db4c085b8429d06fca *inst/doc/Comparisons.Rnw
 dec75e46a1ab234a27c723ccafc10061 *inst/po/it/LC_MESSAGES/Matrix.mo
@@ -1045,7 +1045,7 @@ c60c038f2c6d15c5303d81330991c838 *data/KNex.R
 d8d4dec1de3026e421c1faeee559e6fe *tests/dg_Matrix.R
 9b3cf973b3cc177c9a8c2a025d9cf8e9 *tests/indexing.R
 950b988777a313a0ddb2618c00b8c7be *tests/matprod.R
-43748ae65949ac1c8485c7bdefc33c8d *tests/bind.Rout.save
+cceb9bfea7bd56d2f7b2f9a40a92fe2d *tests/bind.Rout.save
 35fb410d771d7bd3bf4d819d2b2688ab *tests/Class+Meth.R
 33d98d8dcdbe8a42f6ee2b28b97a774a *tests/matr-exp.R
 ffe85c58a3ff60c53ae1d66b4720764e *tests/bind.R
@@ -1062,7 +1062,6 @@ d9e757825755abd46eaa5bb29f1b9848 *tests/dpo-test.R
 2e2939a88b6cce20363a21e3d4e72e84 *tests/Simple.R
 5e53e6b4552a116eb3a0d6d2feff0105 *tests/abIndex-tsts.R
 dddc7f18c7b0c6404b137941124a2ac7 *tests/other-pkgs.R
-6b53624ec3e1dbedfc16f5b8569befc9 *po/tar4transl.sh
 03f0bd81386ab07432b95220dc6b8645 *po/R-ko.po
 6561fe4be8f625001c0c49aadd1ca406 *po/R-de.po
 d6f218f8f5b6e778cab87083c1157f39 *po/R-lt.po
@@ -1077,7 +1076,6 @@ a18df975d91a727e9d8ab9b8e0a83767 *po/R-Matrix.pot
 92178e0e4afe7bd27cbde69fc1e31e55 *po/de.po
 f06f60b57e444b8098c88d4c96d6667b *po/ko.po
 a8b76cf55fbd35cd2af71888cef46c8b *po/fr.po
-3f7a38c6ca71279b56a90eae0e2a1579 *po/R-de.po_MM
 5849d8551656e633856dbbb19a460b6e *vignettes/Intro2Matrix.Rnw
 74ca9e8b3e91ace4ee3f9e85506bcdfa *vignettes/myVignette.sty
 f64681e48c222aad57f4d43cad34d68d *vignettes/Matrix.bib

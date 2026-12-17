@@ -100,7 +100,7 @@ SEXP dgCMatrix_cholsol(SEXP at, SEXP b)
 	/* Find least squares solution of A * X = B, given A' and B : */
 	cholmod_sparse *At = M2CHS(at, 1);
 	PROTECT(b = coerceVector(b, REALSXP));
-	if (LENGTH(b) != At->ncol)
+	if ((size_t) LENGTH(b) != At->ncol)
 		error(_("dimensions of '%s' and '%s' are inconsistent"), "at", "b");
 	if (At->ncol <= 0 || At->ncol < At->nrow)
 		error(_("%s(%s, %s) requires m-by-n '%s' with n >= m > 0"),
@@ -331,24 +331,28 @@ SEXP Csparse_dmperm(SEXP x, SEXP nans, SEXP seed)
 		memcpy(INTEGER(tmp), D->cc, 5 * sizeof(int));
 		SET_VECTOR_ELT(ans, k, tmp);
 		k--;
+	/* fall through */
 	case 5:
 		SET_STRING_ELT(nms, k, mkChar("rr5"));
 		tmp = allocVector(INTSXP, 5);
 		memcpy(INTEGER(tmp), D->rr, 5 * sizeof(int));
 		SET_VECTOR_ELT(ans, k, tmp);
 		k--;
+	/* fall through */
 	case 4:
 		SET_STRING_ELT(nms, k, mkChar("s"));
 		tmp = allocVector(INTSXP, D->nb + 1);
 		memcpy(INTEGER(tmp), D->s, (D->nb + 1) * sizeof(int));
 		SET_VECTOR_ELT(ans, k, tmp);
 		k--;
+	/* fall through */
 	case 3:
 		SET_STRING_ELT(nms, k, mkChar("r"));
 		tmp = allocVector(INTSXP, D->nb + 1);
 		memcpy(INTEGER(tmp), D->r, (D->nb + 1) * sizeof(int));
 		SET_VECTOR_ELT(ans, k, tmp);
 		k--;
+	/* fall through */
 	case 2:
 		SET_STRING_ELT(nms, k, mkChar("q"));
 		tmp = allocVector(INTSXP, A->n);
@@ -356,6 +360,7 @@ SEXP Csparse_dmperm(SEXP x, SEXP nans, SEXP seed)
 			q1[j] = q0[j] + 1;
 		SET_VECTOR_ELT(ans, k, tmp);
 		k--;
+	/* fall through */
 	case 1:
 		SET_STRING_ELT(nms, k, mkChar("p"));
 		tmp = allocVector(INTSXP, A->m);

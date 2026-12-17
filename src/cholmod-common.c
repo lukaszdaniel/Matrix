@@ -233,7 +233,7 @@ cholmod_sparse *sexp_as_cholmod_sparse(cholmod_sparse *A, SEXP from,
 	A->sorted = LOGICAL(cpi)[0];
 	A->packed = 1;
 
-	if (ni > pp[n]) { /* overallocated */
+	if (ni > (size_t) pp[n]) { /* overallocated */
 		A->packed = 0;
 		int *tmp = (int *) R_alloc(n, sizeof(int));
 		for (int j = 0; j < n; ++j)
@@ -1014,11 +1014,10 @@ SEXP cholmod_dense_as_sexp(cholmod_dense *A, int doFree)
  */
 double cholmod_factor_ldetA(cholmod_factor *L)
 {
-	int i, j, p;
 	double ans = 0;
 	if (L->is_super) {
 		int *lpi = (int *) L->pi, *lsup = (int *) L->super;
-		for (i = 0; i < L->nsuper; i++) {
+		for (size_t i = 0; i < L->nsuper; i++) {
 			int nrp1 = 1 + lpi[i + 1] - lpi[i],
 				nc = lsup[i + 1] - lsup[i];
 			double *x = (double *) L->x + ((int *) L->px)[i];
@@ -1028,11 +1027,12 @@ double cholmod_factor_ldetA(cholmod_factor *L)
 	} else {
 		int *li = (int *) L->i, *lp = (int *) L->p;
 		double *lx = (double *) L->x;
-		for (j = 0; j < L->n; j++) {
-			for (p = lp[j]; li[p] != j && p < lp[j + 1]; p++)
+		for (size_t j = 0; j < L->n; j++) {
+			int p = 0;
+			for (p = lp[j]; li[p] != (int) j && p < lp[j + 1]; p++)
 				;
-			if (li[p] != j) {
-				error(_("invalid simplicial Cholesky factorization: structural zero on main diagonal in column %d"),
+			if (li[p] != (int) j) {
+				error(_("invalid simplicial Cholesky factorization: structural zero on main diagonal in column %zu"),
 				      j);
 				break;
 			}

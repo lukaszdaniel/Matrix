@@ -25,6 +25,14 @@
 #include "Msymbols.h"
 Rcomplex Matrix_zzero, Matrix_zone, Matrix_zna;
 
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wcast-function-type-mismatch"
+#else
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wcast-function-type"
+#endif
+
 #define CALLDEF(name, n)  {#name, (DL_FUNC) &name, n}
 #define  EXTDEF(name, n)  {#name, (DL_FUNC) &name, n}
 #define RREGDEF(name   )  R_RegisterCCallable("Matrix", #name, (DL_FUNC) name)
@@ -376,7 +384,7 @@ void attribute_visible R_init_Matrix(DllInfo *info)
 	return;
 }
 
-void R_unload_Matrix(DllInfo *info)
+void R_unload_Matrix(DllInfo * /*info*/)
 {
 	R_cholmod_finish(&c);
 	return;

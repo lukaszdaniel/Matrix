@@ -3,7 +3,7 @@
 #include "expm.h"
 
 /* For matrix exponential calculation : */
-const static double padec [] =
+static const double padec [] =
 {
   5.0000000000000000e-1,
   1.1666666666666667e-1,

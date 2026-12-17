@@ -925,7 +925,7 @@ SEXP R_diagonal_as_dense(SEXP from,
 	return diagonal_as_dense(from, valid[ivalid], kind_, shape_, packed_, ul);
 }
 
-SEXP index_as_dense(SEXP from, const char *class, char kind)
+SEXP index_as_dense(SEXP from, const char * /*class_*/, char kind)
 {
 	SEXP margin = PROTECT(GET_SLOT(from, Matrix_marginSym));
 	int mg = INTEGER(margin)[0] - 1;
@@ -2275,7 +2275,7 @@ SEXP R_diagonal_as_sparse(SEXP from,
 	return diagonal_as_sparse(from, valid[ivalid], kind_, shape_, repr_, ul);
 }
 
-SEXP index_as_sparse(SEXP from, const char *class, char kind, char repr)
+SEXP index_as_sparse(SEXP from, const char * /*class_*/, char kind, char repr)
 {
 	SEXP margin = PROTECT(GET_SLOT(from, Matrix_marginSym));
 	int mg = INTEGER(margin)[0] - 1;
